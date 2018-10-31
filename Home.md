@@ -1,4 +1,4 @@
-Welcome to the pennapps2018-cozy wiki! This project was created by four high school seniors at Middlesex County Academy in Edison, NJ. 
+Welcome to the Cozy wiki! This project was created by four high school seniors at Middlesex County Academy in Edison, NJ. 
 
 Learn more about this project [here](https://devpost.com/software/pennapps-mesh). 
 
